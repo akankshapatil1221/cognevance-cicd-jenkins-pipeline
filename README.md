@@ -146,23 +146,23 @@ The Docker image is pushed to Docker Hub automatically by Jenkins.
 
 ### Application Running
 
-![Application Running](screenshots/02-application-running.png)
+![Application Running](screenshots/02-web-local.png)
 
 ### Docker Container
 
-![Docker Container](screenshots/03-docker-container.png)
+![Docker Container](screenshots/04-docker-container-running.png)
 
 ### Docker Hub
 
-![Docker Hub](screenshots/04-dockerhub.png)
+![Docker Hub](screenshots/06-dockerhub-repository.png)
 
 ### GitHub Repository
 
-![GitHub Repository](screenshots/05-github.png)
+![GitHub Repository](screenshots/08-github-repository.png)
 
 ### Jenkins Configuration
 
-![Jenkins Configuration](screenshots/06-jenkins-configuration.png)
+![Jenkins Configuration](screenshots/10-jenkins-configuration.png)
 
 ### Jenkins Docker Hub Push
 
@@ -170,7 +170,7 @@ The Docker image is pushed to Docker Hub automatically by Jenkins.
 
 ### Jenkins Pipeline Success
 
-![Jenkins Pipeline Success](screenshots/14-jenkins-pipeline-success.png)
+![Jenkins Pipeline Success](screenshots/14-final-cicd-pipeline-success.png)
 
 ### Final Docker Deployment
 
