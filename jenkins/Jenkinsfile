@@ -15,6 +15,12 @@ pipeline {
             }
         }
 
+        stage('Docker Check') {
+            steps {
+                bat 'docker --version'
+            }
+        }
+
         stage('Deploy') {
             steps {
                 echo 'Deploying application...'
