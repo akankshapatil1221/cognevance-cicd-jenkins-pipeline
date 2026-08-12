@@ -15,9 +15,9 @@ pipeline {
             }
         }
 
-        stage('Docker Check') {
+        stage('Docker Build') {
             steps {
-                bat 'docker --version'
+                bat 'docker build -f docker/Dockerfile -t akanksha2104/cicd-web-app:latest .'
             }
         }
 
