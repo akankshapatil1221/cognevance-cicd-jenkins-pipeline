@@ -38,9 +38,12 @@ pipeline {
         }
 
         stage('Deploy') {
-            steps {
-                echo 'Deploying application...'
-            }
-        }
+    steps {
+        bat '''
+            docker rm -f cicd-web-container 2>nul
+            docker run -d -p 8081:80 --name cicd-web-container akanksha2104/cicd-web-app:latest
+        '''
+    }
+}
     }
 }
