@@ -146,7 +146,7 @@ The Docker image is pushed to Docker Hub automatically by Jenkins.
 
 ### Application Running
 
-![Application Running](screenshots/02-web-local.png)
+![web local running](screenshots/02-web-local.png)
 
 ### Docker Container
 
